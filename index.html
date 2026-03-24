@@ -1,0 +1,1809 @@
+<!DOCTYPE html>
+
+
+
+<html lang="zh-Hant">
+
+
+
+<head>
+
+
+
+    <meta charset="UTF-8">
+
+
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+
+    <title>耀晟科技有限公司 | YC Plus Technology</title>
+
+
+
+    <style>
+
+
+
+        /* --- V3.2 穩定版樣式 (完全保留) --- */
+
+
+
+        :root {
+
+
+
+            --primary-color: #004a8f;
+
+
+
+            --secondary-color: #002855;
+
+
+
+            --accent-color: #00b4d8;
+
+
+
+            --text-dark: #333;
+
+
+
+            --text-light: #555;
+
+
+
+            --bg-light: #f8f9fa;
+
+
+
+            --white: #ffffff;
+
+
+
+        }
+
+
+
+        
+
+
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+
+
+        
+
+
+
+        body { 
+
+
+
+            font-family: "Microsoft JhengHei", "Heiti TC", sans-serif;
+
+
+
+            line-height: 1.6; 
+
+
+
+            color: var(--text-dark); 
+
+
+
+            background-color: var(--white); 
+
+
+
+        }
+
+
+
+        
+
+
+
+        a { text-decoration: none; color: inherit; transition: 0.3s; }
+
+
+
+        ul { list-style: none; }
+
+
+
+        
+
+
+
+        /* 導覽列 */
+
+
+
+        header { background: rgba(255, 255, 255, 0.98); box-shadow: 0 2px 10px rgba(0,0,0,0.1); position: fixed; width: 100%; top: 0; z-index: 1000; }
+
+
+
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+
+
+
+        .nav-wrapper { display: flex; justify-content: space-between; align-items: center; height: 80px; }
+
+
+
+        
+
+
+
+        /* Logo (SVG) */
+
+
+
+        .logo { display: flex; align-items: center; text-decoration: none; gap: 10px; }
+
+
+
+        .logo svg { height: 50px; width: auto; } 
+
+
+
+
+
+
+
+        .nav-links { display: flex; gap: 30px; }
+
+
+
+        .nav-links a { font-weight: bold; color: var(--text-dark); }
+
+
+
+        .nav-links a:hover { color: var(--primary-color); }
+
+
+
+        .btn-contact { background: var(--primary-color); color: white !important; padding: 10px 25px; border-radius: 50px; }
+
+
+
+        .btn-contact:hover { background: var(--secondary-color); }
+
+
+
+        .menu-toggle { display: none; font-size: 28px; cursor: pointer; }
+
+
+
+
+
+
+
+        /* 英雄區塊 */
+
+
+
+        .hero { 
+
+
+
+            background: linear-gradient(rgba(0, 40, 85, 0.85), rgba(0, 20, 50, 0.9)), url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80');
+
+
+
+            background-size: cover; background-position: center; height: 90vh; display: flex; align-items: center; text-align: center; color: white; margin-top: 80px;
+
+
+
+        }
+
+
+
+        .hero-content h1 { font-size: 3rem; margin-bottom: 20px; font-weight: 700; }
+
+
+
+        
+
+
+
+        .hero-content p { 
+
+
+
+            font-size: 1.2rem; 
+
+
+
+            margin-bottom: 60px; 
+
+
+
+            opacity: 0.9; 
+
+
+
+            max-width: 800px; 
+
+
+
+            margin-left: auto; 
+
+
+
+            margin-right: auto;
+
+
+
+        }
+
+
+
+        
+
+
+
+        .btn-hero { background: var(--accent-color); color: white; padding: 15px 40px; border-radius: 5px; font-size: 1.1rem; font-weight: bold; }
+
+
+
+        
+
+
+
+        /* 通用區塊 */
+
+
+
+        section { padding: 80px 0; }
+
+
+
+        h2 { text-align: center; font-size: 2.2rem; color: var(--primary-color); margin-bottom: 50px; position: relative; font-weight: bold; }
+
+
+
+        h2::after { content: ''; display: block; width: 60px; height: 4px; background: var(--accent-color); margin: 15px auto 0; }
+
+
+
+        
+
+
+
+        /* 關於我們 */
+
+
+
+        .about { background: var(--white); }
+
+
+
+        .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; }
+
+
+
+        .about-text p { margin-bottom: 15px; color: var(--text-dark); text-align: justify; }
+
+
+
+        .about-highlight { font-weight: bold; color: var(--primary-color); }
+
+
+
+        .about-image img { width: 100%; border-radius: 10px; box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+
+
+
+        
+
+
+
+        /* 產品區塊 */
+
+
+
+        .products { background: var(--bg-light); }
+
+
+
+        .products-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+
+
+
+        .product-card { background: white; border: 1px solid #eee; border-radius: 8px; overflow: hidden; transition: 0.3s; box-shadow: 0 5px 15px rgba(0,0,0,0.05); display: flex; flex-direction: column; }
+
+
+
+        .product-card:hover { transform: translateY(-5px); box-shadow: 0 15px 30px rgba(0,0,0,0.15); border-color: var(--accent-color); }
+
+
+
+        
+
+
+
+        .product-img-box { 
+
+
+
+            width: 100%; height: 250px; background: #fff; display: flex; align-items: center; justify-content: center;
+
+
+
+            border-bottom: 1px solid #f0f0f0; padding: 20px;
+
+
+
+        }
+
+
+
+        .product-img-box img { max-width: 100%; max-height: 100%; object-fit: contain; }
+
+
+
+
+
+
+
+        .product-info { padding: 25px; flex-grow: 1; display: flex; flex-direction: column; }
+
+
+
+        .product-info h3 { color: var(--secondary-color); margin-bottom: 10px; font-size: 1.3rem; min-height: 3rem; }
+
+
+
+        .product-info p { color: var(--text-light); font-size: 0.95rem; margin-bottom: 15px; }
+
+
+
+        
+
+
+
+        .spec-box { background: #f0f4f8; padding: 15px; border-radius: 5px; font-size: 0.85rem; margin-top: auto; }
+
+
+
+        .spec-item { display: flex; justify-content: space-between; margin-bottom: 5px; border-bottom: 1px solid #ddd; padding-bottom: 5px; }
+
+
+
+        
+
+
+
+        /* 服務區塊 */
+
+
+
+        .services { background: var(--primary-color); color: white; text-align: center; }
+
+
+
+        .services h2 { color: white; }
+
+
+
+        .service-item { 
+
+
+
+            font-size: 1.5rem; border: 2px solid rgba(255,255,255,0.3); display: inline-block; padding: 20px 40px; 
+
+
+
+            border-radius: 50px; background: rgba(255,255,255,0.1); 
+
+
+
+        }
+
+
+
+        
+
+
+
+        /* 聯絡我們 (表單) */
+
+
+
+        .contact-section { background: white; }
+
+
+
+        .contact-wrapper { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; max-width: 1000px; margin: 0 auto; border: 1px solid #eee; border-radius: 10px; overflow: hidden; box-shadow: 0 5px 20px rgba(0,0,0,0.05); }
+
+
+
+        .contact-info { background: var(--secondary-color); color: white; padding: 40px; }
+
+
+
+        .contact-info h3 { font-size: 1.5rem; margin-bottom: 20px; }
+
+
+
+        .contact-item { margin-bottom: 20px; font-size: 1.1rem; }
+
+
+
+        .contact-item strong { display: block; color: var(--accent-color); margin-bottom: 5px; }
+
+
+
+        
+
+
+
+        .contact-form { padding: 40px; background: white; }
+
+
+
+        .form-group { margin-bottom: 20px; }
+
+
+
+        .form-group label { display: block; margin-bottom: 5px; font-weight: bold; }
+
+
+
+        .form-group input, .form-group textarea { 
+
+
+
+            width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 5px; font-size: 1rem;
+
+
+
+        }
+
+
+
+        .form-group textarea { height: 100px; }
+
+
+
+        .btn-submit { 
+
+
+
+            background: var(--primary-color); color: white; border: none; padding: 10px 30px; font-size: 1.1rem; 
+
+
+
+            border-radius: 5px; cursor: pointer; width: 100%; 
+
+
+
+        }
+
+
+
+
+
+
+
+        footer { background: #1a1a1a; color: #888; text-align: center; padding: 20px 0; font-size: 0.9rem; }
+
+
+
+
+
+
+
+        @media (max-width: 768px) {
+
+
+
+            .nav-links { display: none; position: absolute; top: 80px; left: 0; width: 100%; background: white; flex-direction: column; text-align: center; padding: 20px 0; box-shadow: 0 5px 10px rgba(0,0,0,0.1); }
+
+
+
+            .nav-links.active { display: flex; }
+
+
+
+            .menu-toggle { display: block; }
+
+
+
+            .hero-content h1 { font-size: 2rem; }
+
+
+
+            .about-grid, .contact-wrapper { grid-template-columns: 1fr; }
+
+
+
+        }
+
+
+
+
+
+
+
+        /* ------------------------------------------- */
+
+
+
+        /* --- 新增：語言切換功能樣式 (不影響原設計) --- */
+
+
+
+        /* ------------------------------------------- */
+
+
+
+        
+
+
+
+        /* 1. 懸浮按鈕樣式 */
+
+
+
+        .lang-switch-fixed {
+
+
+
+            position: fixed;
+
+
+
+            top: 22px;        /* 為了對齊 Header 內容，微調位置 */
+
+
+
+            left: 20px;
+
+
+
+            z-index: 2000;    /* 比 Header 層級更高 */
+
+
+
+            background: white;
+
+
+
+            border: 1px solid #ddd;
+
+
+
+            border-radius: 30px;
+
+
+
+            padding: 5px 10px;
+
+
+
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+
+
+
+            font-size: 13px;
+
+
+
+            font-weight: bold;
+
+
+
+            display: flex;
+
+
+
+            align-items: center;
+
+
+
+            gap: 5px;
+
+
+
+        }
+
+
+
+        
+
+
+
+        .lang-btn {
+
+
+
+            cursor: pointer;
+
+
+
+            padding: 2px 8px;
+
+
+
+            border-radius: 15px;
+
+
+
+            color: #888;
+
+
+
+            transition: 0.3s;
+
+
+
+        }
+
+
+
+
+
+
+
+        .lang-btn:hover { color: var(--primary-color); }
+
+
+
+        
+
+
+
+        .lang-btn.active {
+
+
+
+            background-color: var(--primary-color);
+
+
+
+            color: white;
+
+
+
+        }
+
+
+
+
+
+
+
+        .lang-divider { color: #ddd; }
+
+
+
+
+
+
+
+        /* 2. 切換邏輯 */
+
+
+
+        /* 預設隱藏英文 */
+
+
+
+        .lang-en { display: none; }
+
+
+
+        
+
+
+
+        /* 當 body 加上 en-mode 類別時，隱藏中文，顯示英文 */
+
+
+
+        body.en-mode .lang-zh { display: none !important; }
+
+
+
+        body.en-mode .lang-en { display: block !important; }
+
+
+
+        
+
+
+
+        /* 針對 inline 元素的修正 (避免換行) */
+
+
+
+        span.lang-en { display: none; }
+
+
+
+        body.en-mode span.lang-en { display: inline !important; }
+
+
+
+
+
+
+
+    </style>
+
+
+
+</head>
+
+
+
+<body>
+
+
+
+
+
+
+
+    <div class="lang-switch-fixed">
+
+
+
+        <span class="lang-btn active" onclick="setLang('zh')">中</span>
+
+
+
+        <span class="lang-divider">|</span>
+
+
+
+        <span class="lang-btn" onclick="setLang('en')">EN</span>
+
+
+
+    </div>
+
+
+
+
+
+
+
+    <header>
+
+
+
+        <div class="container nav-wrapper">
+
+
+
+            <a href="#" class="logo" style="margin-left: 60px;">
+
+
+
+                <svg width="220" height="60" viewBox="0 0 220 60" xmlns="http://www.w3.org/2000/svg">
+
+
+
+                    <circle cx="30" cy="30" r="28" fill="#004a8f" />
+
+
+
+                    <text x="30" y="42" font-family="Arial, sans-serif" font-weight="bold" font-size="24" fill="white" text-anchor="middle" font-style="italic">YC</text>
+
+
+
+                    <text x="68" y="42" font-family="Arial, sans-serif" font-weight="bold" font-size="28" fill="#004a8f" font-style="italic">PLUS</text>
+
+
+
+                </svg>
+
+
+
+            </a>
+
+
+
+            <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+
+
+            <ul class="nav-links">
+
+
+
+                <li><a href="#about">
+
+
+
+                    <span class="lang-zh">關於我們</span>
+
+
+
+                    <span class="lang-en">About Us</span>
+
+
+
+                </a></li>
+
+
+
+                <li><a href="#products">
+
+
+
+                    <span class="lang-zh">產品介紹</span>
+
+
+
+                    <span class="lang-en">Products</span>
+
+
+
+                </a></li>
+
+
+
+                <li><a href="#services">
+
+
+
+                    <span class="lang-zh">專業服務</span>
+
+
+
+                    <span class="lang-en">Services</span>
+
+
+
+                </a></li>
+
+
+
+                <li><a href="#contact" class="btn-contact">
+
+
+
+                    <span class="lang-zh">聯絡我們</span>
+
+
+
+                    <span class="lang-en">Contact</span>
+
+
+
+                </a></li>
+
+
+
+            </ul>
+
+
+
+        </div>
+
+
+
+    </header>
+
+
+
+
+
+
+
+    <section class="hero">
+
+
+
+        <div class="container hero-content">
+
+
+
+            <h1>
+
+
+
+                <span class="lang-zh">耀晟科技有限公司</span>
+
+
+
+                <span class="lang-en">YC PLUS TECHNOLOGY</span>
+
+
+
+                <br>
+
+
+
+                <span style="font-size: 0.5em; font-weight: 300;">YAO CHENG PLUS TECHNOLOGY</span>
+
+
+
+            </h1>
+
+
+
+            <p>
+
+
+
+                <span class="lang-zh">半導體及光電設備耗材銷售 | 供應鏈整合專家</span>
+
+
+
+                <span class="lang-en">Specialized in Semiconductor & Optoelectronic Consumables.</span>
+
+
+
+                <br>
+
+
+
+                Your Trusted Partner in Semiconductor Solutions.
+
+
+
+            </p>
+
+
+
+            <a href="#products" class="btn-hero">
+
+
+
+                <span class="lang-zh">瀏覽產品</span>
+
+
+
+                <span class="lang-en">View Products</span>
+
+
+
+            </a>
+
+
+
+        </div>
+
+
+
+    </section>
+
+
+
+
+
+
+
+    <section id="about" class="about">
+
+
+
+        <div class="container">
+
+
+
+            <h2>
+
+
+
+                <span class="lang-zh">關於我們</span>
+
+
+
+                <span class="lang-en">About Us</span>
+
+
+
+            </h2>
+
+
+
+            <div class="about-grid">
+
+
+
+                <div class="about-text">
+
+
+
+                    <div class="lang-zh">
+
+
+
+                        <p><strong>耀晟科技有限公司 (YC Plus)</strong> 成立於 2006 年，專注於半導體及光電設備耗材銷售、設備維修與供應鏈整合服務。</p>
+
+
+
+                        <p>多年來持續深耕產業，合作夥伴涵蓋 <span class="about-highlight">台積電、聯電、美光、友達光電</span> 等國際大廠，並與 PPE PERLAST 等全球知名材料供應商長期合作。我們致力於以高品質產品與專業服務，協助客戶提升製程效率與競爭力。</p>
+
+
+
+                    </div>
+
+
+
+                    
+
+
+
+                    <div class="lang-en">
+
+
+
+                        <p>Founded in 2006, YC Plus specializes in the sales of semiconductor and optoelectronic equipment consumables, equipment maintenance, and supply chain integration services.</p>
+
+
+
+                        <p>Over the years, we have deeply cultivated the industry and established long-term partnerships with leading global manufacturers such as <span class="about-highlight">TSMC, UMC, Micron, and AUO</span>. We also collaborate closely with world-renowned material suppliers including PPE PERLAST.</p>
+
+
+
+                        <p>Committed to delivering high-quality products and professional services, we strive to help our customers enhance process efficiency and overall competitiveness.</p>
+
+
+
+                    </div>
+
+
+
+                </div>
+
+
+
+                <div class="about-image">
+
+
+
+                    <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Factory">
+
+
+
+                </div>
+
+
+
+            </div>
+
+
+
+        </div>
+
+
+
+    </section>
+
+
+
+
+
+
+
+    <section id="products" class="products">
+
+
+
+        <div class="container">
+
+
+
+            <h2>
+
+
+
+                <span class="lang-zh">產品介紹</span>
+
+
+
+                <span class="lang-en">Products</span>
+
+
+
+            </h2>
+
+
+
+            <div class="products-grid">
+
+
+
+                
+
+
+
+                <div class="product-card">
+
+
+
+                    <div class="product-img-box">
+
+
+
+                        <img src="prod1.png" onerror="this.src='https://placehold.co/400x300?text=O-Rings'" alt="Semiconductor O-rings">
+
+
+
+                    </div>
+
+
+
+                    <div class="product-info">
+
+
+
+                        <h3>
+
+
+
+                            <span class="lang-zh">半導體用 O 形環</span>
+
+
+
+                            <span class="lang-en">Semiconductor O-rings</span>
+
+
+
+                        </h3>
+
+
+
+                        <p class="lang-zh">PPE 專精於高性能半導體用 O 形環的研發與製造，提供適用於最嚴苛製程的密封解決方案。</p>
+
+
+
+                        <p class="lang-en">PPE is a specialist in the development and manufacture of high performance semiconductor O-rings, for the most critical of applications.</p>
+
+
+
+                    </div>
+
+
+
+                </div>
+
+
+
+
+
+
+
+                <div class="product-card">
+
+
+
+                    <div class="product-img-box">
+
+
+
+                        <img src="prod2.jpg" onerror="this.src='https://placehold.co/400x300?text=Custom+Seals'" alt="Custom Seals">
+
+
+
+                    </div>
+
+
+
+                    <div class="product-info">
+
+
+
+                        <h3>
+
+
+
+                            <span class="lang-zh">客製化密封件</span>
+
+
+
+                            <span class="lang-en">Custom Seals</span>
+
+
+
+                        </h3>
+
+
+
+                        <p class="lang-zh">PPE 設計並製造客製化橡膠成型零件及工程元件，以滿足各類密封需求。</p>
+
+
+
+                        <p class="lang-en">PPE designs and manufactures custom molded rubber parts and bespoke engineered components to meet any sealing requirement.</p>
+
+
+
+                    </div>
+
+
+
+                </div>
+
+
+
+
+
+
+
+                <div class="product-card">
+
+
+
+                    <div class="product-img-box">
+
+
+
+                        <img src="prod3.png" onerror="this.src='https://placehold.co/400x300?text=Wafer+Handling'" alt="Wafer Handling Components">
+
+
+
+                    </div>
+
+
+
+                    <div class="product-info">
+
+
+
+                        <h3>
+
+
+
+                            <span class="lang-zh">晶圓傳送元件</span>
+
+
+
+                            <span class="lang-en">Wafer Handling Components</span>
+
+
+
+                        </h3>
+
+
+
+                        <p class="lang-zh">PPE 生產高性能晶圓傳送元件，有助提升半導體製程的速度與效率。</p>
+
+
+
+                        <p class="lang-en">PPE is a manufacturer of high performance wafer handling components, increasing the speed and efficiency of semiconductor manufacturing.</p>
+
+
+
+                    </div>
+
+
+
+                </div>
+
+
+
+
+
+
+
+                <div class="product-card">
+
+
+
+                    <div class="product-img-box">
+
+
+
+                        <img src="prod4.png" onerror="this.src='https://placehold.co/400x300?text=Flange+Fittings'" alt="KF-ISO-NW Flange Fittings">
+
+
+
+                    </div>
+
+
+
+                    <div class="product-info">
+
+
+
+                        <h3>
+
+
+
+                            <span class="lang-zh">KF-ISO-NW 法蘭配件</span>
+
+
+
+                            <span class="lang-en">KF-ISO-NW Flange Fittings</span>
+
+
+
+                        </h3>
+
+
+
+                        <p class="lang-zh">用於法蘭之間的定位與密封，為關鍵的半導體真空環境提供可靠的密封性能。</p>
+
+
+
+                        <p class="lang-en">Used to centre and seal two flanges, providing reliable vacuum seals within critical semiconductor environments.</p>
+
+
+
+                    </div>
+
+
+
+                </div>
+
+
+
+
+
+
+
+                <div class="product-card">
+
+
+
+                    <div class="product-img-box">
+
+
+
+                        <img src="prod5.jpg" onerror="this.src='https://placehold.co/400x300?text=Sapphire+Tube'" alt="Sapphire Tube Replacement">
+
+
+
+                    </div>
+
+
+
+                    <div class="product-info">
+
+
+
+                        <h3>
+
+
+
+                            <span class="lang-zh">石英／藍寶石管替換件</span>
+
+
+
+                            <span class="lang-en">Sapphire Tube Replacement</span>
+
+
+
+                        </h3>
+
+
+
+                        <p>Equipment：ULVAC / AMAT / LAM / NOVELLUS</p>
+
+
+
+                        <div class="spec-box">
+
+
+
+                            <div class="spec-item"><span>Part No.</span> <span>SA7610QTZ2...</span></div>
+
+
+
+                            <div class="spec-item"><span>Tube Dia.</span> <span>25.4 mm</span></div>
+
+
+
+                            <div class="spec-item"><span>Material</span> <span>Quartz / Sapphire</span></div>
+
+
+
+                        </div>
+
+
+
+                    </div>
+
+
+
+                </div>
+
+
+
+
+
+
+
+            </div>
+
+
+
+        </div>
+
+
+
+    </section>
+
+
+
+
+
+
+
+    <section id="services" class="services">
+
+
+
+        <div class="container">
+
+
+
+            <h2>
+
+
+
+                <span class="lang-zh">專業服務</span>
+
+
+
+                <span class="lang-en">Services</span>
+
+
+
+            </h2>
+
+
+
+            <div class="service-item">
+
+
+
+                RF Maintenance
+
+
+
+            </div>
+
+
+
+            <p style="margin-top: 30px; opacity: 0.9; font-size: 1.1rem;">
+
+
+
+                <span class="lang-zh">提供專業設備檢測與修繕，確保產線穩定運行。</span>
+
+
+
+                <span class="lang-en">Professional equipment inspection and maintenance to ensure stable production line operation.</span>
+
+
+
+            </p>
+
+
+
+        </div>
+
+
+
+    </section>
+
+
+
+
+
+
+
+    <section id="contact" class="contact-section">
+
+
+
+        <div class="container">
+
+
+
+            <h2>
+
+
+
+                <span class="lang-zh">聯絡我們</span>
+
+
+
+                <span class="lang-en">Contact Us</span>
+
+
+
+            </h2>
+
+
+
+            <div class="contact-wrapper">
+
+
+
+                <div class="contact-info">
+
+
+
+                    <h3>Get In Touch</h3>
+
+
+
+                    <p style="margin-bottom: 30px; opacity: 0.8;">
+
+
+
+                        <span class="lang-zh">如果您有任何產品需求或技術諮詢，歡迎透過表單或以下方式聯繫我們。</span>
+
+
+
+                        <span class="lang-en">If you have any product requirements or technical inquiries, please feel free to contact us via the form or details below.</span>
+
+
+
+                    </p>
+
+
+
+                    <div class="contact-item"><strong>Tel:</strong><span>+886 3-658-8390</span></div>
+
+
+
+                    <div class="contact-item"><strong>Fax:</strong><span>+886 3-658-8860</span></div>
+
+
+
+                    <div class="contact-item"><strong>Email:</strong><span>sales@ycplus.com.tw</span></div>
+
+
+
+                </div>
+
+
+
+                <div class="contact-form">
+
+
+
+                    <form name="contact" method="POST" data-netlify="true">
+
+
+
+                        <div class="form-group">
+
+
+
+                            <label>
+
+
+
+                                <span class="lang-zh">您的姓名</span>
+
+
+
+                                <span class="lang-en">Name</span>
+
+
+
+                            </label>
+
+
+
+                            <input type="text" name="name" required placeholder="Name / 姓名">
+
+
+
+                        </div>
+
+
+
+                        <div class="form-group">
+
+
+
+                            <label>
+
+
+
+                                <span class="lang-zh">電子郵件</span>
+
+
+
+                                <span class="lang-en">Email</span>
+
+
+
+                            </label>
+
+
+
+                            <input type="email" name="email" required placeholder="example@company.com">
+
+
+
+                        </div>
+
+
+
+                        <div class="form-group">
+
+
+
+                            <label>
+
+
+
+                                <span class="lang-zh">詢問內容</span>
+
+
+
+                                <span class="lang-en">Message</span>
+
+
+
+                            </label>
+
+
+
+                            <textarea name="message" required placeholder="Message..."></textarea>
+
+
+
+                        </div>
+
+
+
+                        <button type="submit" class="btn-submit">
+
+
+
+                            <span class="lang-zh">送出訊息</span>
+
+
+
+                            <span class="lang-en">Send Message</span>
+
+
+
+                        </button>
+
+
+
+                    </form>
+
+
+
+                </div>
+
+
+
+            </div>
+
+
+
+        </div>
+
+
+
+    </section>
+
+
+
+
+
+
+
+    <footer>
+
+
+
+        <p>&copy; 2024 YAO CHENG PLUS TECHNOLOGY CO., LTD. All Rights Reserved.</p>
+
+
+
+    </footer>
+
+
+
+
+
+
+
+    <script>
+
+
+
+        function toggleMenu() {
+
+
+
+            const nav = document.querySelector('.nav-links');
+
+
+
+            nav.classList.toggle('active');
+
+
+
+        }
+
+
+
+
+
+
+
+        // 語言切換功能
+
+
+
+        function setLang(lang) {
+
+
+
+            const body = document.body;
+
+
+
+            const btnZh = document.querySelector('.lang-btn[onclick="setLang(\'zh\')"]');
+
+
+
+            const btnEn = document.querySelector('.lang-btn[onclick="setLang(\'en\')"]');
+
+
+
+
+
+
+
+            if (lang === 'en') {
+
+
+
+                body.classList.add('en-mode');
+
+
+
+                btnEn.classList.add('active');
+
+
+
+                btnZh.classList.remove('active');
+
+
+
+            } else {
+
+
+
+                body.classList.remove('en-mode');
+
+
+
+                btnZh.classList.add('active');
+
+
+
+                btnEn.classList.remove('active');
+
+
+
+            }
+
+
+
+        }
+
+
+
+    </script>
+
+
+
+</body>
+
+
+
+</html>
